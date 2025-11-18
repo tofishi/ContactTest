@@ -72,7 +72,7 @@
     <script src="{{ asset('admin/js/config.js') }}"></script>
   </head>
 
-<body style="background: black;">
+<body style="">
 
     @include('admin.auth.layout.header')
 

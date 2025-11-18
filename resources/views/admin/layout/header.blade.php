@@ -34,12 +34,11 @@
                         <div class="d-flex align-items-center">
                           <div class="flex-shrink-0 me-2">
                             <div class="avatar avatar-online">
-                              <img src="{{ asset('admin/img/avatars/1.png') }}" alt class="rounded-circle" />
+                              <img src="{{ asset('admin/img/avatars/2.png') }}" alt class="rounded-circle" />
                             </div>
                           </div>
                           <div class="flex-grow-1">
-                            <h6 class="mb-0">Kendall
-Williamson</h6>
+                            <h6 class="mb-0">Monica Arora</h6>
                             <small class="text-body-secondary">Admin</small>
                           </div>
                         </div>

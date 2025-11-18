@@ -18,7 +18,7 @@
         margin-top: 10px;
     }
     .card{
-           background: rgba(0, 0, 0, 0.4);
+           background:#6862ae;
     border: 1px solid white;
     border-radius: 40px;
     }
@@ -64,12 +64,7 @@ color:white !important;
 }
  
 </style>
-    <div class="container-xxl" style="background-image: url('admin/img/custome/cruise.jpg'); background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center;
-    height: 100vh;
-    margin: 0;
-   
+    <div class="container-xxl" 
     ">
       <div class="authentication-wrapper authentication-basic container-p-y">
         <div class="authentication-inner py-6">
@@ -113,18 +108,7 @@ color:white !important;
                   
                   <div class="error password_error"></div>
                 </div>
-                
-                <!-- <div class="my-8">
-                  <div class="d-flex justify-content-between">
-                    <div class="form-check mb-0 ms-2">
-                      <input class="form-check-input" type="checkbox" id="remember-me" />
-                      <label class="form-check-label" for="remember-me"> Remember Me </label>
-                    </div>
-                    <a href="auth-forgot-password-basic.html">
-                      <p class="mb-0">Forgot Password?</p>
-                    </a>
-                  </div>
-                </div> -->
+           
                 <div class="mb-6">
                   <button class="btn btn-primary d-grid w-100" type="submit">Login</button>
                 </div>

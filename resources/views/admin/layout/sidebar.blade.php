@@ -1,13 +1,9 @@
       <aside id="layout-menu" class="layout-menu menu-vertical menu">
   <div class="app-brand demo">
     <a href="#" class="app-brand-link">
-      <span class="app-brand-logo demo">
-        <span class="text-primary">
-          <img src="{{ asset('admin/img/logo/light-logo.png') }}">
-        </span>
-      </span>
+     
       <span class="app-brand-text demo menu-text fw-bold ms-3">
-        RED Hospitality & Leisure
+        Contact Crud
       </span>
     </a>
   </div>
@@ -38,20 +34,13 @@
           </a>
         </li>
 
-        <li class="menu-item {{ request()->routeIs('report.create') ? 'active' : '' }}">
-          <a href="{{ route('report.create') }}" class="menu-link">
+        <li class="menu-item {{ request()->routeIs('contacts') ? 'active' : '' }}">
+          <a href="{{ route('contacts') }}" class="menu-link">
               <i class="menu-icon icon-base ti tabler-file-description"></i>
-            <div>Generate Report</div>
+            <div>Contacts</div>
           </a>
         </li>
-
-        <li class="menu-item {{ request()->routeIs('report-logs') || request()->routeIs('summary')  ? 'active' : '' }} ">
-          
-          <a href="{{ route('report-logs') }}" class="menu-link">
-              <i class="menu-icon icon-base ti tabler-history"></i>
-            <div>Upload Logs</div>
-          </a>
-        </li>
+ 
     <!-- Apps & Pages -->
     <li class="menu-header small">
       <span class="menu-header-text" data-i18n="Apps & Pages">Apps &amp; Pages</span>

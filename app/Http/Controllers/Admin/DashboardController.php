@@ -14,7 +14,7 @@ class DashboardController extends Controller
     return view('admin.dashboard');
 }
  
-   public function locations() {
+   public function contacts() {
       $locations =  Location::get();
       $items =  Item::where('location_id',55555)->get();
 
